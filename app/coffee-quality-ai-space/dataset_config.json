@@ -1,0 +1,50 @@
+{
+    "dataset": "USK-Coffee",
+    "seed": 42,
+    "original_image_size": [
+        256,
+        256
+    ],
+    "image_size": 224,
+    "channels": 3,
+    "num_classes": 4,
+    "classes": [
+        "defect",
+        "longberry",
+        "peaberry",
+        "premium"
+    ],
+    "class_to_idx": {
+        "defect": 0,
+        "longberry": 1,
+        "peaberry": 2,
+        "premium": 3
+    },
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "batch_size": 32,
+    "num_workers": 2,
+    "augmentation": {
+        "horizontal_flip_probability": 0.5,
+        "rotation_degrees": 15,
+        "rotation_interpolation": "bilinear",
+        "rotation_fill": [
+            230,
+            230,
+            230
+        ]
+    },
+    "splits": {
+        "train": 4800,
+        "val": 1600,
+        "test": 1600
+    }
+}

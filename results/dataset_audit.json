@@ -1,0 +1,18 @@
+{
+  "total": 8000,
+  "valid": 8000,
+  "corrupt": 0,
+  "unique_hashes": 8000,
+  "duplicate_groups": 0,
+  "cross_split": 0,
+  "cross_class": 0,
+  "dimensions": {
+    "(256, 256)": 8000
+  },
+  "modes": {
+    "RGB": 8000
+  },
+  "formats": {
+    "JPEG": 8000
+  }
+}

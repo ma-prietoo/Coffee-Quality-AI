@@ -1,0 +1,5 @@
+,PyTorch,ExecuTorch,Diferencia (pp)
+accuracy,87.75,87.75,0.0
+f1_macro,87.73514383645905,87.73514383645905,0.0
+precision_macro,88.35328823177882,88.35328823177882,0.0
+recall_macro,87.75,87.75,0.0

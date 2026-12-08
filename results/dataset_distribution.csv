@@ -1,0 +1,6 @@
+,train,val,test,Total
+defect,1200,400,400,2000
+longberry,1200,400,400,2000
+peaberry,1200,400,400,2000
+premium,1200,400,400,2000
+Total,4800,1600,1600,8000

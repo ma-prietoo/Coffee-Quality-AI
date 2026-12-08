@@ -1,0 +1,71 @@
+{
+  "architecture": "MobileNetV2",
+  "dataset": "USK-Coffee",
+  "checkpoint_epoch": 26,
+  "precision": "FP32",
+  "backend": "XNNPACK",
+  "device": "CPU",
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "num_test_images": 1600,
+  "model_size": {
+    "pytorch_mib": 8.73902416229248,
+    "executorch_mib": 8.478775024414062,
+    "reduction_percent": 2.978011423762303
+  },
+  "latency": {
+    "warmup_runs": 30,
+    "measured_runs": 200,
+    "pytorch_mean_ms": 52.24248277499999,
+    "executorch_mean_ms": 18.23718142,
+    "pytorch_p95_ms": 68.49607625,
+    "executorch_p95_ms": 27.945954249999996,
+    "reduction_percent": 65.09128117332284,
+    "speedup": 2.8646138661376543
+  },
+  "memory": {
+    "pytorch_peak_mib": 730.6588541666666,
+    "executorch_peak_mib": 550.3072916666666,
+    "peak_reduction_percent": 24.68341572425002,
+    "pytorch_increment_mib": 48.131510416666664,
+    "executorch_increment_mib": 18.600260416666668,
+    "increment_reduction_percent": 61.35533612877045
+  },
+  "predictive_performance": {
+    "pytorch": {
+      "accuracy": 0.8775,
+      "f1_macro": 0.8773514383645904,
+      "precision_macro": 0.8835328823177881,
+      "recall_macro": 0.8775
+    },
+    "executorch": {
+      "accuracy": 0.8775,
+      "f1_macro": 0.8773514383645904,
+      "precision_macro": 0.8835328823177881,
+      "recall_macro": 0.8775
+    },
+    "matching_predictions": 1600,
+    "different_predictions": 0,
+    "agreement_percent": 100.0,
+    "max_absolute_error": 0.00018215179443359375,
+    "mean_absolute_error": 1.9277988030808046e-05,
+    "numeric_agreement_percent": 100.0
+  },
+  "environment": {
+    "pytorch": "2.15.0+cu132",
+    "torchvision": "0.29.1+cpu",
+    "executorch": "1.6.0",
+    "system": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pytorch_threads": 1,
+    "cpu_count": 2,
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz"
+  },
+  "model_sha256": {
+    "pth": "b768f274b11fe62d308ee72ef244744981807660793a9f28218c6d7b7c7e72f0",
+    "pte": "3a11537ad054e9f830497973bfb193de71a0369713542a1d706f0343cda89a4b"
+  }
+}

@@ -1,4 +1,4 @@
-# ☕ Coffee Quality AI
+# Coffee Quality AI
 
 ## Sistema de apoyo al control de calidad de granos de café verde arábica mediante visión por computador y aprendizaje profundo
 

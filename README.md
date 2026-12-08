@@ -7,13 +7,6 @@
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![ExecuTorch](https://img.shields.io/badge/ExecuTorch-Optimization-512BD4?style=for-the-badge)
 ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-![Accuracy](https://img.shields.io/badge/Test_Accuracy-87.75%25-success)
-![F1 Macro](https://img.shields.io/badge/Test_F1_Macro-87.74%25-success)
-![Agreement](https://img.shields.io/badge/ExecuTorch_Agreement-100%25-success)
-![Speedup](https://img.shields.io/badge/Inference_Speedup-2.865x-blue)
-![Dataset](https://img.shields.io/badge/Dataset-8000_images-brown)
 
 ---
 

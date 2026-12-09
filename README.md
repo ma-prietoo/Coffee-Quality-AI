@@ -25,10 +25,10 @@
 
 ### Integrantes
 
-- María de los Ángeles Prieto Ortega.
-- [Nombre del integrante].
-- [Nombre del integrante].
-- [Nombre del integrante].
+- Maria De Los Angeles Prieto Ortega
+- Christopher Andres Piedrahita Pavas
+- Juan Esteban Mora Diaz
+- Juan Eduardo Paez Galviz
 
 ---
 

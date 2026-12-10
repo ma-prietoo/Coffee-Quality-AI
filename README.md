@@ -1274,8 +1274,6 @@ Estos resultados demuestran que es posible mejorar la eficiencia computacional d
 
 Finalmente, la implementación de una aplicación interactiva mediante Gradio permitió integrar las etapas de preprocesamiento, inferencia y visualización de resultados en un prototipo funcional.
 
-Coffee Quality AI constituye una herramienta académica de apoyo al control de calidad del café, con posibilidades de ampliación hacia aplicaciones de inspección visual automatizada y sistemas embebidos.
-
 ---
 
 # 20. Referencias

@@ -50,9 +50,8 @@
 17. [Reproducibilidad y ejecución](#17-reproducibilidad-y-ejecución)
 18. [Limitaciones](#18-limitaciones)
 19. [Trabajo futuro](#19-trabajo-futuro)
-20. [Cumplimiento de los entregables](#20-cumplimiento-de-los-entregables)
-21. [Conclusiones](#21-conclusiones)
-22. [Referencias](#22-referencias)
+20. [Conclusiones](#21-conclusiones)
+21. [Referencias](#22-referencias)
 
 ---
 
@@ -1275,32 +1274,6 @@ Como posibles líneas de continuación del proyecto se plantean:
 - Desarrollar mecanismos de separación automatizada de granos.
 
 Estas actividades corresponden a posibles trabajos futuros y no hacen parte de los experimentos realizados en la versión actual.
-
----
-
-# 20. Cumplimiento de los entregables
-
-| Requerimiento | Evidencia | Estado |
-|---|---|---|
-| Solución a un problema real | Coffee Quality AI | Completado |
-| Clasificación de imágenes | MobileNetV2 | Completado |
-| Modelo entrenado | best_mobilenetv2.pth | Completado |
-| Train Loss vs Validation Loss | loss_curves.png | Completado |
-| Train Metric vs Validation Metric | f1_curves.png | Completado |
-| Justificación de arquitectura | Notebook 02 y README | Completado |
-| Justificación de Loss y métricas | Notebook 02 y README | Completado |
-| Reporte de evaluación | Notebook 03 | Completado |
-| Matriz de confusión | confusion_matrix.png | Completado |
-| Exportación con ExecuTorch | coffee_quality.pte | Completado |
-| Comparación de memoria | memory_benchmark.png | Completado |
-| Comparación de latencia | latency_benchmark.png | Completado |
-| Verificación de concordancia | Notebook 04 | Completado |
-| Aplicación interactiva | Notebook 05 - Gradio | Completado |
-| Hugging Face Space | Aplicación preparada | Pendiente de publicación |
-| Repositorio reproducible | GitHub | En organización |
-| README | README.md | Documentado |
-| Presentación final | Sustentación académica | Pendiente |
-| Evaluación aleatoria en vivo | Aplicación interactiva | Pendiente de sustentación |
 
 ---
 

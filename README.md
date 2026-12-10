@@ -1333,10 +1333,6 @@ Coffee Quality AI constituye una herramienta académica de apoyo al control de c
 - Febriana et al. (2022). *USK-Coffee Dataset*. IEEE.
 - Sitio oficial del dataset: https://coffee.comvislab-usk.org/
 
-## Referencia técnica
-
-- PyTorch. *Getting Started with ExecuTorch — MobileNetV2*, referencia técnica incluida en la propuesta del proyecto.
-
 ---
 
 <div align="center">

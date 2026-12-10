@@ -987,7 +987,7 @@ flowchart TD
 
 ## 15.3. Demostración
 
-![Aplicación Coffee Quality AI](figures/Demo.png)
+![Aplicación Coffee Quality AI](figures/Demo.jpeg)
 
 ### Google Colab
 

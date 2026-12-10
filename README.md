@@ -12,16 +12,14 @@
 
 ## Información académica
 
-| Información | Descripción |
-|---|---|
-| Universidad | Universidad Nacional de Colombia |
-| Sede | Manizales |
-| Programa | Ingeniería Electrónica |
-| Asignatura | Procesamiento Digital de Imágenes |
-| Proyecto | Proyecto final |
-| Periodo académico | 2026-2 |
-| Tarea de visión por computador | Clasificación multiclase de imágenes |
-| Nombre del proyecto | Coffee Quality AI |
+**Universidad Nacional de Colombia**  
+Sede Manizales  
+**Programa:** Ingeniería Electrónica  
+**Asignatura:** Procesamiento Digital de Imágenes  
+**Periodo académico:** 2026-2  
+**Tarea de visión por computador:** Clasificación multiclase de imágenes  
+
+---
 
 ### Integrantes
 

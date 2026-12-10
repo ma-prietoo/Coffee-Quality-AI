@@ -49,9 +49,8 @@
 16. [Estructura del repositorio](#16-estructura-del-repositorio)
 17. [Reproducibilidad y ejecución](#17-reproducibilidad-y-ejecución)
 18. [Limitaciones](#18-limitaciones)
-19. [Trabajo futuro](#19-trabajo-futuro)
-20. [Conclusiones](#21-conclusiones)
-21. [Referencias](#22-referencias)
+19. [Conclusiones](#19-conclusiones)
+20. [Referencias](#20-referencias)
 
 ---
 
@@ -1257,27 +1256,7 @@ Por estas razones, Coffee Quality AI se presenta como una herramienta de apoyo a
 
 ---
 
-# 19. Trabajo futuro
-
-Como posibles líneas de continuación del proyecto se plantean:
-
-- Evaluar la capacidad de generalización utilizando imágenes de café colombiano.
-- Ampliar el dataset mediante fotografías obtenidas en condiciones reales.
-- Mejorar el reconocimiento de granos defectuosos.
-- Estudiar técnicas adicionales de regularización.
-- Evaluar métodos de calibración de probabilidades.
-- Analizar imágenes fuera del dominio de entrenamiento.
-- Incorporar detección o segmentación para clasificar múltiples granos.
-- Estudiar técnicas de cuantización INT8.
-- Evaluar el modelo sobre dispositivos embebidos.
-- Integrar el sistema en una estación de inspección visual.
-- Desarrollar mecanismos de separación automatizada de granos.
-
-Estas actividades corresponden a posibles trabajos futuros y no hacen parte de los experimentos realizados en la versión actual.
-
----
-
-# 21. Conclusiones
+# 19. Conclusiones
 
 El desarrollo de Coffee Quality AI permitió implementar una solución de visión por computador orientada a la clasificación automática de granos de café verde arábica.
 
@@ -1299,7 +1278,7 @@ Coffee Quality AI constituye una herramienta académica de apoyo al control de c
 
 ---
 
-# 22. Referencias
+# 20. Referencias
 
 ## Dataset
 

@@ -1333,44 +1333,9 @@ Coffee Quality AI constituye una herramienta académica de apoyo al control de c
 - Febriana et al. (2022). *USK-Coffee Dataset*. IEEE.
 - Sitio oficial del dataset: https://coffee.comvislab-usk.org/
 
-## Material académico
-
-Universidad Nacional de Colombia, Sede Manizales.
-
-Asignatura: Procesamiento Digital de Imágenes, periodo 2026-2.
-
-Materiales utilizados durante el desarrollo del proyecto:
-
-- Clase 6 - Redes neuronales convolucionales y Deep Learning.
-- Clase 9 - Clasificación de imágenes.
-- Clase 12 - Exportación mediante ExecuTorch.
-- Clase 12 - Hugging Face Spaces.
-- Parte 2 - Ejecución de aplicaciones interactivas mediante Gradio y Google Colab.
-- Propuesta aprobada del proyecto final Coffee Quality AI.
-
 ## Referencia técnica
 
 - PyTorch. *Getting Started with ExecuTorch — MobileNetV2*, referencia técnica incluida en la propuesta del proyecto.
-
----
-
-## Agradecimientos
-
-Se agradece a los responsables del dataset USK-Coffee por facilitar el acceso a las imágenes utilizadas durante el desarrollo del proyecto.
-
-Asimismo, se reconoce el acompañamiento académico de la asignatura Procesamiento Digital de Imágenes de la Universidad Nacional de Colombia, Sede Manizales.
-
----
-
-## Uso académico y disponibilidad de los datos
-
-Este proyecto fue desarrollado con fines académicos.
-
-Los derechos correspondientes al dataset USK-Coffee pertenecen a sus respectivos autores.
-
-El acceso y la redistribución de las imágenes originales están sujetos a las condiciones establecidas por los responsables del dataset.
-
-La publicación del código, modelos y evidencias debe respetar dichas condiciones.
 
 ---
 

@@ -12,8 +12,7 @@
 
 ## Información académica
 
-**Universidad Nacional de Colombia**  
-Sede Manizales  
+**Universidad Nacional de Colombia Sede Manizales**  
 **Programa:** Ingeniería Electrónica  
 **Asignatura:** Procesamiento Digital de Imágenes  
 **Periodo académico:** 2026-2  
